@@ -1,0 +1,3 @@
+Ceci est le contenu de mon fichier texte.
+Node.js permet de lire facilement des fichiers!
+Bonne pratique: toujours gérer les erreurs.

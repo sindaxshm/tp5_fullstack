@@ -1,0 +1,3 @@
+Bonjour, ceci est un test.
+Node.js est puissant !
+Copie créée avec Node.js

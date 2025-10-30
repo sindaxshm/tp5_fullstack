@@ -1,0 +1,13 @@
+{
+  "watch": ["serveur.js", "routes/", "modules/"],
+  "ext": "js,json,html",
+  "ignore": ["data/", "public/", "node_modules/", ".git/"],
+  "exec": "node serveur.js",
+  "env": {
+    "NODE_ENV": "development",
+    "PORT": 3000
+  },
+  "stdin": false,
+  "stdout": true,
+  "stderr": true
+}
